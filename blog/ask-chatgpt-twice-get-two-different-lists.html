@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (Analytics) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-53SFLXB3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI answers change every time you ask. Four studies explain why there&#x27;s no &quot;#1 on ChatGPT,&quot; plus a 20-minute test to see how often AI names your business.">
+  <meta property="og:title" content="Ask ChatGPT Twice, Get Two Different Lists">
+  <meta property="og:description" content="AI answers change every time you ask. Four studies explain why there&#x27;s no &quot;#1 on ChatGPT,&quot; plus a 20-minute test to see how often AI names your business.">
+  <meta property="og:url" content="https://audaz.agency/blog/ask-chatgpt-twice-get-two-different-lists">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-11-28">
+  <meta property="article:author" content="Rene Galan">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://audaz.agency/blog/ask-chatgpt-twice-get-two-different-lists" />
+
+  <title>Ask ChatGPT Twice, Get Two Different Lists | AUDAZ Agency</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+
+  <!-- HubSpot Tracking -->
+  <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/246149326.js"></script>
+
+  <style>
+    .animate { opacity: 0; transform: translateY(20px); transition: opacity 0.5s ease, transform 0.5s ease; }
+    .animate.visible { opacity: 1; transform: translateY(0); }
+
+    /* Article-specific styles — scoped so they don't affect other pages */
+    .article-wrap { max-width: 720px; margin: 0 auto; padding: 0 1.5rem; }
+    .article-meta { font-size: 0.9rem; color: #6b6b66; margin: 0.75rem 0 2rem; }
+    .article-meta span + span::before { content: " · "; margin: 0 0.35rem; }
+    .answer-block { background: #fff7e8; border-left: 4px solid #EF9F27; padding: 1.25rem 1.5rem; margin: 1.5rem 0 2.5rem; font-size: 1.1rem; line-height: 1.6; }
+    .article-body h2 { margin-top: 2.5rem; margin-bottom: 0.75rem; font-size: 1.6rem; }
+    .article-body p { line-height: 1.7; margin-bottom: 1.25rem; }
+    .article-body a { color: inherit; text-decoration: underline; text-decoration-color: #EF9F27; text-underline-offset: 2px; }
+    .article-body ul, .article-body ol { line-height: 1.7; margin-bottom: 1.25rem; padding-left: 1.4rem; }
+    .article-body li { margin-bottom: 0.6rem; }
+    .article-body ul.checklist { list-style: none; padding-left: 0; }
+    .article-body ul.checklist li { padding-left: 1.8rem; position: relative; }
+    .article-body ul.checklist li::before { content: "☐"; position: absolute; left: 0; color: #EF9F27; }
+    .article-body img { width: 100%; height: auto; border-radius: 12px; margin: 1.5rem 0 2rem; }
+    .article-body .short-answer { background: #fff7e8; border-left: 4px solid #EF9F27; padding: 1rem 1.25rem; }
+    .article-body .takeaway { border-top: 2px solid #EF9F27; border-bottom: 2px solid #EF9F27; padding: 1rem 0; margin: 2rem 0; font-weight: 700; }
+    .article-body .author-note { color: #6b6b66; font-size: 0.95rem; }
+    .table-wrap { overflow-x: auto; margin: 1rem 0 1.5rem; -webkit-overflow-scrolling: touch; }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 0.9rem; line-height: 1.5; min-width: 560px; }
+    .article-body th { text-align: left; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: #6b6b66; padding: 0 0.75rem 0.6rem 0; border-bottom: 1px solid #cfc9bc; font-weight: 600; vertical-align: bottom; }
+    .article-body td { padding: 0.75rem 0.75rem 0.75rem 0; border-bottom: 1px solid #e5e0d5; vertical-align: top; }
+    .article-body td:first-child { font-weight: 700; }
+    .article-body td .sub-note { display: block; font-weight: 400; font-size: 0.8rem; color: #6b6b66; margin-top: 0.2rem; }
+    .faq-block { margin-top: 3rem; border-top: 1px solid #e5e0d5; padding-top: 2rem; }
+    .faq-block h3 { font-size: 1.1rem; margin: 1.5rem 0 0.4rem; }
+    .faq-block p { margin-bottom: 0; color: #4a4a46; }
+    .article-cta { background: #0A0A0A; color: #F6F3EC; border-radius: 16px; padding: 2.25rem 2rem; margin: 3rem 0 2rem; text-align: center; }
+    .article-cta h3 { font-size: 1.5rem; margin-bottom: 0.75rem; }
+    .article-cta p { color: #bdb9b0; margin-bottom: 1.5rem; }
+    .article-body h3 { margin-top: 2rem; margin-bottom: 0.6rem; font-size: 1.25rem; }
+    .article-body blockquote { border-left: 4px solid #EF9F27; margin: 0 0 1.25rem; padding: 0.75rem 1.25rem; background: #fff7e8; font-style: italic; line-height: 1.6; }
+    .article-body table.equal-cols td:first-child { font-weight: 400; }
+    .article-body table.score-table th, .article-body table.score-table td { text-align: right; }
+    .article-body table.score-table th:first-child, .article-body table.score-table td:first-child { text-align: left; }
+    .article-body table.score-table td:nth-child(2) { font-weight: 700; color: #B8730A; }
+  </style>
+
+    <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:image" content="https://audaz.agency/images/blog/ask-chatgpt-twice-hero.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1072">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://audaz.agency/blog/ask-chatgpt-twice-get-two-different-lists#article",
+      "headline": "Ask ChatGPT Twice, Get Two Different Lists",
+      "description": "AI answers change every time you ask. Four studies explain why there's no \"#1 on ChatGPT,\" plus a 20-minute test to see how often AI names your business.",
+      "image": "https://audaz.agency/images/blog/ask-chatgpt-twice-hero.jpg",
+      "url": "https://audaz.agency/blog/ask-chatgpt-twice-get-two-different-lists",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "@id": "https://audaz.agency/#rene-galan",
+        "name": "Rene Galan",
+        "jobTitle": "Co-Founder & AI Consulting Director",
+        "url": "https://audaz.agency/about"
+      },
+      "publisher": {
+        "@id": "https://audaz.agency/#organization"
+      },
+      "mainEntityOfPage": "https://audaz.agency/blog/ask-chatgpt-twice-get-two-different-lists",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "The AI Visibility Brief",
+        "url": "https://aivisibilitybrief.substack.com"
+      },
+      "about": [
+        "AI visibility",
+        "ChatGPT",
+        "Google AI Mode",
+        "Local SEO",
+        "Bing Places for Business"
+      ],
+      "keywords": "ChatGPT recommendations, AI visibility, AI search consistency, local business, Google AI Mode, Gemini, Bing Places, AEO, GEO, small business marketing"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://audaz.agency/blog/ask-chatgpt-twice-get-two-different-lists#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does ChatGPT give different answers to the same question?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each answer is built fresh, so the businesses it names can change from one try to the next. In BrightLocal's study of local searches, repeat searches matched only 20–33% of the time across ChatGPT, Google AI Mode and AI Overviews."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my business rank #1 on ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not in a fixed way. SparkToro found less than a 1-in-100 chance of getting the same list of brands twice. A better measure is how often AI names you across repeated tries, such as 4 out of 10."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I measure my business's AI visibility?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pick two questions a customer would ask. Ask each one 5 times in ChatGPT and 5 times in Google AI Mode, logged out, in a fresh private window each time. Count how many times out of 10 you appear in each tool, then repeat the same test in 30 days."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://audaz.agency/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://audaz.agency/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ask ChatGPT twice, get two different lists",
+          "item": "https://audaz.agency/blog/ask-chatgpt-twice-get-two-different-lists"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">
+        <img src="/images/brand/audaz-wordmark-light.png" alt="AUDAZ Agency" width="114" height="24" class="nav-logo-img">
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="/about" class="nav-link" id="nav-about">About</a>
+        <a href="/services" class="nav-link" id="nav-services">Services</a>
+        <a href="/portfolio" class="nav-link" id="nav-portfolio">Portfolio</a>
+        <a href="/blog" class="nav-link" id="nav-blog">Blog</a>
+        <a href="/contact" class="nav-link" id="nav-contact">Contact</a>
+        <a href="/audit" class="nav-link" id="nav-audit">Free Audit</a>
+        <div class="lang-toggle">
+          <button class="lang-btn" data-lang="en" id="btn-en">EN</button>
+          <button class="lang-btn" data-lang="es" id="btn-es">ES</button>
+        </div>
+
+        <a href="/contact" class="btn btn-danger btn-sm" id="nav-book">Book a call</a>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+    <!-- Article -->
+  <article class="section">
+    <div class="article-wrap">
+
+      <span class="section-label" data-en="THE AI VISIBILITY BRIEF · ISSUE 15" data-es="THE AI VISIBILITY BRIEF · EDICIÓN 15">THE AI VISIBILITY BRIEF · ISSUE 15</span>
+
+      <h1 data-en="Ask ChatGPT Twice, Get Two Different Lists" data-es="Pregúntale dos veces a ChatGPT y recibirás dos listas distintas">Ask ChatGPT Twice, Get Two Different Lists</h1>
+
+      <div class="article-meta">
+        <span data-en="By Rene Galan, Co-Founder &amp;amp; AI Consulting Director" data-es="Por Rene Galan, Cofundador y Director de Consultoría en IA">By Rene Galan, Co-Founder &amp; AI Consulting Director</span>
+        <span data-en="Published November 28, 2026" data-es="Publicado el 28 de noviembre de 2026">Published November 28, 2026</span>
+        <span data-en="Updated November 28, 2026" data-es="Actualizado el 28 de noviembre de 2026">Updated November 28, 2026</span>
+      </div>
+
+      <div class="answer-block" data-en="AI answers aren&#x27;t fixed. Ask ChatGPT or Google&#x27;s AI the same local question twice and you&#x27;ll often get a different list. Four studies found the same thing. So there&#x27;s no “#1 on ChatGPT.” The number worth tracking is how often AI names you out of 10 tries, and this issue shows a 20-minute way to measure it." data-es="Las respuestas de la IA no son fijas. Hazle a ChatGPT o a la IA de Google la misma pregunta local dos veces y muchas veces recibirás una lista distinta. Cuatro estudios encontraron lo mismo. Así que no existe el “#1 en ChatGPT”. El número que vale la pena seguir es cuántas veces te nombra la IA en 10 intentos, y esta edición te muestra cómo medirlo en 20 minutos.">AI answers aren't fixed. Ask ChatGPT or Google's AI the same local question twice and you'll often get a different list. Four studies found the same thing. So there's no “#1 on ChatGPT.” The number worth tracking is how often AI names you out of 10 tries, and this issue shows a 20-minute way to measure it.</div>
+
+      <img src="../images/blog/ask-chatgpt-twice-hero.jpg" alt="The AI Visibility Brief, Issue 15: Ask twice, get two lists. The same question, “Who's the best plumber near me?”, asked twice gets two different lists of businesses." width="1920" height="1072" loading="eager" style="width:100%;height:auto;border-radius:12px;margin:0 0 2rem;">
+
+      <div class="article-body">
+
+        <p data-en="Try this. Open ChatGPT and ask, “Who&#x27;s the best [your service] in [your town]?” Write down the names. Now open a new chat and ask the exact same thing." data-es="Prueba esto. Abre ChatGPT y pregunta: “¿Quién es el mejor [tu servicio] en [tu ciudad]?” Anota los nombres. Ahora abre un chat nuevo y haz exactamente la misma pregunta.">Try this. Open ChatGPT and ask, “Who's the best [your service] in [your town]?” Write down the names. Now open a new chat and ask the exact same thing.</p>
+        <p data-en="Odds are the list changed. A name dropped off. A new one showed up. Maybe the order shuffled." data-es="Lo más probable es que la lista haya cambiado. Un nombre desapareció. Apareció uno nuevo. Quizás cambió el orden.">Odds are the list changed. A name dropped off. A new one showed up. Maybe the order shuffled.</p>
+        <p data-en="That&#x27;s not a glitch. It&#x27;s how these tools work. Every answer is built fresh. And it changes how you should measure whether AI recommends your business." data-es="No es una falla. Así funcionan estas herramientas. Cada respuesta se arma desde cero. Y eso cambia cómo deberías medir si la IA recomienda tu negocio.">That's not a glitch. It's how these tools work. Every answer is built fresh. And it changes how you should measure whether AI recommends your business.</p>
+        <h2 data-en="The research: AI answers move around a lot" data-es="La investigación: las respuestas de la IA cambian mucho">The research: AI answers move around a lot</h2>
+        <p data-en="Four separate studies asked AI the same questions over and over. They used different tools and different methods, but they landed in the same place." data-es="Cuatro estudios distintos le hicieron a la IA las mismas preguntas una y otra vez. Usaron herramientas y métodos diferentes, pero llegaron al mismo lugar.">Four separate studies asked AI the same questions over and over. They used different tools and different methods, but they landed in the same place.</p>
+        <ul>
+<li data-en="&lt;strong&gt;Local businesses, three AI tools.&lt;/strong&gt; BrightLocal ran about 200,000 local searches for 1,300+ business locations. When the same search ran again, only 20–33% of the businesses matched (ChatGPT 23%, Google AI Mode 21%, AI Overviews 33%). A business that showed up once came back in about half of later tries. (&lt;a href=&quot;https://www.brightlocal.com/research/local-ai-visibility-study/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;BrightLocal&lt;/a&gt;)" data-es="&lt;strong&gt;Negocios locales, tres herramientas de IA.&lt;/strong&gt; BrightLocal hizo unas 200,000 búsquedas locales para más de 1,300 ubicaciones de negocios. Cuando se repitió la misma búsqueda, solo coincidió entre el 20 y el 33% de los negocios (ChatGPT 23%, Google AI Mode 21%, AI Overviews 33%). Un negocio que apareció una vez volvió a salir en más o menos la mitad de los intentos siguientes. (&lt;a href=&quot;https://www.brightlocal.com/research/local-ai-visibility-study/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;BrightLocal&lt;/a&gt;)"><strong>Local businesses, three AI tools.</strong> BrightLocal ran about 200,000 local searches for 1,300+ business locations. When the same search ran again, only 20–33% of the businesses matched (ChatGPT 23%, Google AI Mode 21%, AI Overviews 33%). A business that showed up once came back in about half of later tries. (<a href="https://www.brightlocal.com/research/local-ai-visibility-study/" target="_blank" rel="noopener">BrightLocal</a>)</li>
+<li data-en="&lt;strong&gt;Gemini, local services.&lt;/strong&gt; Steady Demand asked Gemini the same local question twice across 497 searches. Only about 43% of the cited sites matched. Gemini picked the same top business just 5.1% of the time. Google&#x27;s regular map results did it 83.3% of the time. (&lt;a href=&quot;https://www.steadydemand.com/ai-citation-ledger-grounding-drift/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Steady Demand&lt;/a&gt;)" data-es="&lt;strong&gt;Gemini, servicios locales.&lt;/strong&gt; Steady Demand le hizo a Gemini la misma pregunta local dos veces en 497 búsquedas. Solo coincidió cerca del 43% de los sitios citados. Gemini escogió el mismo negocio principal apenas el 5.1% de las veces. Los resultados normales del mapa de Google lo hicieron el 83.3% de las veces. (&lt;a href=&quot;https://www.steadydemand.com/ai-citation-ledger-grounding-drift/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Steady Demand&lt;/a&gt;)"><strong>Gemini, local services.</strong> Steady Demand asked Gemini the same local question twice across 497 searches. Only about 43% of the cited sites matched. Gemini picked the same top business just 5.1% of the time. Google's regular map results did it 83.3% of the time. (<a href="https://www.steadydemand.com/ai-citation-ledger-grounding-drift/" target="_blank" rel="noopener">Steady Demand</a>)</li>
+<li data-en="&lt;strong&gt;Brand lists.&lt;/strong&gt; SparkToro had 600 volunteers run the same prompts 2,961 times in ChatGPT, Claude and Google&#x27;s AI. The chance of getting the same list twice was less than 1 in 100. (&lt;a href=&quot;https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;SparkToro&lt;/a&gt;)" data-es="&lt;strong&gt;Listas de marcas.&lt;/strong&gt; SparkToro tuvo a 600 voluntarios repitiendo las mismas preguntas 2,961 veces en ChatGPT, Claude y la IA de Google. La probabilidad de recibir la misma lista dos veces fue menor a 1 en 100. (&lt;a href=&quot;https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;SparkToro&lt;/a&gt;)"><strong>Brand lists.</strong> SparkToro had 600 volunteers run the same prompts 2,961 times in ChatGPT, Claude and Google's AI. The chance of getting the same list twice was less than 1 in 100. (<a href="https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/" target="_blank" rel="noopener">SparkToro</a>)</li>
+<li data-en="&lt;strong&gt;1,200 ChatGPT runs.&lt;/strong&gt; One test ran 12 questions 100 times each. ChatGPT named 44 different brands per question on average, but only about 5 showed up 80% of the time or more. (&lt;a href=&quot;https://searchengineland.com/repeated-chatgpt-runs-brand-visibility-468552&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Search Engine Land&lt;/a&gt;)" data-es="&lt;strong&gt;1,200 búsquedas en ChatGPT.&lt;/strong&gt; Una prueba hizo 12 preguntas 100 veces cada una. ChatGPT nombró 44 marcas distintas por pregunta en promedio, pero solo unas 5 aparecieron el 80% de las veces o más. (&lt;a href=&quot;https://searchengineland.com/repeated-chatgpt-runs-brand-visibility-468552&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Search Engine Land&lt;/a&gt;)"><strong>1,200 ChatGPT runs.</strong> One test ran 12 questions 100 times each. ChatGPT named 44 different brands per question on average, but only about 5 showed up 80% of the time or more. (<a href="https://searchengineland.com/repeated-chatgpt-runs-brand-visibility-468552" target="_blank" rel="noopener">Search Engine Land</a>)</li>
+</ul>
+        <p data-en="A fair warning: every one of these companies sells AI-visibility tools or services. But they work separately, with different methods, and they all found the same thing." data-es="Una advertencia justa: cada una de estas empresas vende herramientas o servicios de visibilidad en IA. Pero trabajan por separado, con métodos distintos, y todas encontraron lo mismo.">A fair warning: every one of these companies sells AI-visibility tools or services. But they work separately, with different methods, and they all found the same thing.</p>
+        <h2 data-en="What this means for you" data-es="Lo que esto significa para ti">What this means for you</h2>
+        <ol>
+<li data-en="&lt;strong&gt;One check means nothing.&lt;/strong&gt; If ChatGPT named you once, that&#x27;s not a win. If it skipped you once, that&#x27;s not a loss. Steady Demand put it well: a single check is “closer to a coin flip with better-than-even odds than a verdict.”" data-es="&lt;strong&gt;Una sola revisión no significa nada.&lt;/strong&gt; Si ChatGPT te nombró una vez, no es una victoria. Si te ignoró una vez, no es una derrota. Steady Demand lo dijo bien: una sola revisión se parece más a lanzar una moneda con probabilidades un poco a tu favor que a un veredicto."><strong>One check means nothing.</strong> If ChatGPT named you once, that's not a win. If it skipped you once, that's not a loss. Steady Demand put it well: a single check is “closer to a coin flip with better-than-even odds than a verdict.”</li>
+<li data-en="&lt;strong&gt;There&#x27;s no “#1 on ChatGPT.”&lt;/strong&gt; Anyone selling you a ranking position in AI is selling something that doesn&#x27;t hold still. SparkToro&#x27;s Rand Fishkin called those rankings “full of baloney.”" data-es="&lt;strong&gt;No existe el “#1 en ChatGPT”.&lt;/strong&gt; Quien te venda una posición de ranking en la IA te está vendiendo algo que no se queda quieto. Rand Fishkin, de SparkToro, dijo que esos rankings son pura palabrería."><strong>There's no “#1 on ChatGPT.”</strong> Anyone selling you a ranking position in AI is selling something that doesn't hold still. SparkToro's Rand Fishkin called those rankings “full of baloney.”</li>
+<li data-en="&lt;strong&gt;Track how often, not what position.&lt;/strong&gt; “ChatGPT named us 4 times out of 10” is a real number. You can watch it go up." data-es="&lt;strong&gt;Mide cuántas veces, no en qué posición.&lt;/strong&gt; “ChatGPT nos nombró 4 de 10 veces” es un número real. Puedes ver cómo sube."><strong>Track how often, not what position.</strong> “ChatGPT named us 4 times out of 10” is a real number. You can watch it go up.</li>
+<li data-en="&lt;strong&gt;Every AI tool is its own world.&lt;/strong&gt; Gemini and ChatGPT shared only 8.3% of their sources on the same local questions. (&lt;a href=&quot;https://www.steadydemand.com/ai-citation-ledger/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Steady Demand&lt;/a&gt;) Check each one separately." data-es="&lt;strong&gt;Cada herramienta de IA es un mundo aparte.&lt;/strong&gt; Gemini y ChatGPT compartieron solo el 8.3% de sus fuentes en las mismas preguntas locales. (&lt;a href=&quot;https://www.steadydemand.com/ai-citation-ledger/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Steady Demand&lt;/a&gt;) Revisa cada una por separado."><strong>Every AI tool is its own world.</strong> Gemini and ChatGPT shared only 8.3% of their sources on the same local questions. (<a href="https://www.steadydemand.com/ai-citation-ledger/" target="_blank" rel="noopener">Steady Demand</a>) Check each one separately.</li>
+<li data-en="&lt;strong&gt;Google Maps is still the steady one.&lt;/strong&gt; In &lt;a href=&quot;https://www.brightlocal.com/research/local-ai-visibility-study/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;BrightLocal’s study&lt;/a&gt;, Maps named a tracked business in 66% of searches. The AI tools: 32–38%. And Google Business Profile data made up 28.5% of everything the AI tools cited. Your profile still does the heavy lifting." data-es="&lt;strong&gt;Google Maps sigue siendo el más estable.&lt;/strong&gt; En el &lt;a href=&quot;https://www.brightlocal.com/research/local-ai-visibility-study/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;estudio de BrightLocal&lt;/a&gt;, Maps nombró a un negocio en el 66% de las búsquedas. Las herramientas de IA: entre 32 y 38%. Y los datos del Perfil de Empresa en Google fueron el 28.5% de todo lo que citaron las herramientas de IA. Tu perfil sigue haciendo el trabajo pesado."><strong>Google Maps is still the steady one.</strong> In <a href="https://www.brightlocal.com/research/local-ai-visibility-study/" target="_blank" rel="noopener">BrightLocal’s study</a>, Maps named a tracked business in 66% of searches. The AI tools: 32–38%. And Google Business Profile data made up 28.5% of everything the AI tools cited. Your profile still does the heavy lifting.</li>
+</ol>
+        <h2 data-en="Do this week: the 10-try test (20 minutes)" data-es="Para esta semana: la prueba de 10 intentos (20 minutos)">Do this week: the 10-try test (20 minutes)</h2>
+        <ul class="checklist">
+<li data-en="&lt;strong&gt;Pick 2 questions a real customer would ask.&lt;/strong&gt; One broad (“best [service] in [town]”) and one specific to what you&#x27;re best at." data-es="&lt;strong&gt;Escoge 2 preguntas que haría un cliente real.&lt;/strong&gt; Una general (“el mejor [servicio] en [ciudad]”) y una específica sobre lo que mejor haces."><strong>Pick 2 questions a real customer would ask.</strong> One broad (“best [service] in [town]”) and one specific to what you're best at.</li>
+<li data-en="&lt;strong&gt;Go logged out.&lt;/strong&gt; Open a private or incognito window and go to chatgpt.com without signing in. Your own account knows you, so it may name you more than it would for a stranger." data-es="&lt;strong&gt;Hazlo sin iniciar sesión.&lt;/strong&gt; Abre una ventana privada o de incógnito y entra a chatgpt.com sin iniciar sesión. Tu propia cuenta te conoce, así que puede nombrarte más de lo que lo haría con un desconocido."><strong>Go logged out.</strong> Open a private or incognito window and go to chatgpt.com without signing in. Your own account knows you, so it may name you more than it would for a stranger.</li>
+<li data-en="&lt;strong&gt;Ask each question 5 times.&lt;/strong&gt; Close the window and open a fresh one each time. Use the exact same words." data-es="&lt;strong&gt;Haz cada pregunta 5 veces.&lt;/strong&gt; Cierra la ventana y abre una nueva cada vez. Usa exactamente las mismas palabras."><strong>Ask each question 5 times.</strong> Close the window and open a fresh one each time. Use the exact same words.</li>
+<li data-en="&lt;strong&gt;Do the same in Google.&lt;/strong&gt; Search in a private window and click the AI Mode tab." data-es="&lt;strong&gt;Haz lo mismo en Google.&lt;/strong&gt; Busca en una ventana privada y haz clic en la pestaña AI Mode."><strong>Do the same in Google.</strong> Search in a private window and click the AI Mode tab.</li>
+<li data-en="&lt;strong&gt;Count.&lt;/strong&gt; How many times out of 10 did you show up in each tool? Write both numbers down with today&#x27;s date." data-es="&lt;strong&gt;Cuenta.&lt;/strong&gt; ¿Cuántas veces de 10 apareciste en cada herramienta? Anota los dos números con la fecha de hoy."><strong>Count.</strong> How many times out of 10 did you show up in each tool? Write both numbers down with today's date.</li>
+<li data-en="&lt;strong&gt;Note the repeat names.&lt;/strong&gt; Which businesses show up every time? Look at their Google profile and their website. Do they have more reviews? A page named after your town? Prices listed?" data-es="&lt;strong&gt;Fíjate en los nombres que se repiten.&lt;/strong&gt; ¿Qué negocios aparecen siempre? Mira su perfil de Google y su sitio web. ¿Tienen más reseñas? ¿Una página con el nombre de tu ciudad? ¿Precios publicados?"><strong>Note the repeat names.</strong> Which businesses show up every time? Look at their Google profile and their website. Do they have more reviews? A page named after your town? Prices listed?</li>
+<li data-en="&lt;strong&gt;Fix one thing.&lt;/strong&gt; Usually it&#x27;s reviews, or a page that says plainly what you do and where." data-es="&lt;strong&gt;Arregla una cosa.&lt;/strong&gt; Casi siempre son las reseñas, o una página que diga claramente qué haces y dónde."><strong>Fix one thing.</strong> Usually it's reviews, or a page that says plainly what you do and where.</li>
+<li data-en="&lt;strong&gt;Set a reminder for 30 days.&lt;/strong&gt; Same questions, same way. Compare the count, not the order." data-es="&lt;strong&gt;Ponte un recordatorio para dentro de 30 días.&lt;/strong&gt; Las mismas preguntas, de la misma forma. Compara cuántas veces apareces, no el orden."><strong>Set a reminder for 30 days.</strong> Same questions, same way. Compare the count, not the order.</li>
+</ul>
+        <h2 data-en="Tool I&#x27;m Using: Bing Places for Business" data-es="La herramienta que estoy usando: Bing Places for Business">Tool I'm Using: Bing Places for Business</h2>
+        <p data-en="&lt;a href=&quot;https://www.bing.com/forbusiness&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Bing Places for Business&lt;/a&gt; is Microsoft&#x27;s free version of Google Business Profile." data-es="&lt;a href=&quot;https://www.bing.com/forbusiness&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Bing Places for Business&lt;/a&gt; es la versión gratis de Microsoft del Perfil de Empresa en Google."><a href="https://www.bing.com/forbusiness" target="_blank" rel="noopener">Bing Places for Business</a> is Microsoft's free version of Google Business Profile.</p>
+        <p data-en="You can import your Google Business Profile, so your name, hours and contact details carry over without retyping. Then its Recommendation Tool points out what&#x27;s missing, like photos, hours or links. (&lt;a href=&quot;https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Microsoft Bing Blog&lt;/a&gt;)" data-es="Puedes importar tu Perfil de Empresa en Google, así tu nombre, horario y datos de contacto pasan sin volver a escribirlos. Luego su herramienta de recomendaciones te muestra lo que falta, como fotos, horario o enlaces. (&lt;a href=&quot;https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Microsoft Bing Blog&lt;/a&gt;)">You can import your Google Business Profile, so your name, hours and contact details carry over without retyping. Then its Recommendation Tool points out what's missing, like photos, hours or links. (<a href="https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research" target="_blank" rel="noopener">Microsoft Bing Blog</a>)</p>
+        <p data-en="Here&#x27;s where AUDAZ stands: we set up our profile about a month ago by importing it from Google, then added hours, photos, a description and our social links. Bing still shows the listing as “pending publish,” with an estimate of 7–12 days. I&#x27;ll report back once it&#x27;s live." data-es="Así va AUDAZ: creamos nuestro perfil hace más o menos un mes importándolo desde Google, y luego agregamos horario, fotos, una descripción y nuestras redes sociales. Bing todavía muestra el listado como “pendiente de publicar”, con un estimado de 7 a 12 días. Les cuento cuando esté publicado.">Here's where AUDAZ stands: we set up our profile about a month ago by importing it from Google, then added hours, photos, a description and our social links. Bing still shows the listing as “pending publish,” with an estimate of 7–12 days. I'll report back once it's live.</p>
+        <p data-en="Why bother? AI tools pull from more than Google. Microsoft says deeper links between Bing Places, Bing Maps and Copilot are coming. Being listed correctly now costs you nothing." data-es="¿Por qué hacerlo? Las herramientas de IA no solo usan Google. Microsoft dice que vienen conexiones más profundas entre Bing Places, Bing Maps y Copilot. Estar bien listado hoy no te cuesta nada.">Why bother? AI tools pull from more than Google. Microsoft says deeper links between Bing Places, Bing Maps and Copilot are coming. Being listed correctly now costs you nothing.</p>
+        <h2 data-en="One more thing" data-es="Una cosa más">One more thing</h2>
+        <p data-en="Run the 10-try test and send me your number, by replying to the newsletter or through our &lt;a href=&quot;/contact&quot;&gt;contact page&lt;/a&gt;. “3 out of 10” is a great starting point, not a failure. I want to see where everyone starts." data-es="Haz la prueba de 10 intentos y mándame tu número, respondiendo al newsletter o por nuestra &lt;a href=&quot;/contact&quot;&gt;página de contacto&lt;/a&gt;. “3 de 10” es un gran punto de partida, no un fracaso. Quiero ver dónde empieza cada uno.">Run the 10-try test and send me your number, by replying to the newsletter or through our <a href="/contact">contact page</a>. “3 out of 10” is a great starting point, not a failure. I want to see where everyone starts.</p>
+        <p class="takeaway" data-en="We don&#x27;t do quiet." data-es="We don&#x27;t do quiet.">We don't do quiet.</p>
+        <h2 data-en="Sources" data-es="Fuentes">Sources</h2>
+        <ul>
+<li data-en="&lt;a href=&quot;https://www.brightlocal.com/research/local-ai-visibility-study/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Study: AI local search data&lt;/a&gt;, BrightLocal, updated November 13, 2026" data-es="&lt;a href=&quot;https://www.brightlocal.com/research/local-ai-visibility-study/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Study: AI local search data&lt;/a&gt;, BrightLocal, actualizado el 13 de noviembre de 2026"><a href="https://www.brightlocal.com/research/local-ai-visibility-study/" target="_blank" rel="noopener">Study: AI local search data</a>, BrightLocal, updated November 13, 2026</li>
+<li data-en="&lt;a href=&quot;https://www.steadydemand.com/ai-citation-ledger-grounding-drift/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Grounding Drift&lt;/a&gt;, Steady Demand, August 2026, updated September 9, 2026" data-es="&lt;a href=&quot;https://www.steadydemand.com/ai-citation-ledger-grounding-drift/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Grounding Drift&lt;/a&gt;, Steady Demand, agosto de 2026, actualizado el 9 de septiembre de 2026"><a href="https://www.steadydemand.com/ai-citation-ledger-grounding-drift/" target="_blank" rel="noopener">Grounding Drift</a>, Steady Demand, August 2026, updated September 9, 2026</li>
+<li data-en="&lt;a href=&quot;https://www.steadydemand.com/ai-citation-ledger/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;AI Citation Ledger&lt;/a&gt;, Steady Demand, August 2026, updated September 9, 2026" data-es="&lt;a href=&quot;https://www.steadydemand.com/ai-citation-ledger/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;AI Citation Ledger&lt;/a&gt;, Steady Demand, agosto de 2026, actualizado el 9 de septiembre de 2026"><a href="https://www.steadydemand.com/ai-citation-ledger/" target="_blank" rel="noopener">AI Citation Ledger</a>, Steady Demand, August 2026, updated September 9, 2026</li>
+<li data-en="&lt;a href=&quot;https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;AIs are highly inconsistent when recommending brands or products&lt;/a&gt;, SparkToro, January 2026" data-es="&lt;a href=&quot;https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;AIs are highly inconsistent when recommending brands or products&lt;/a&gt;, SparkToro, enero de 2026"><a href="https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/" target="_blank" rel="noopener">AIs are highly inconsistent when recommending brands or products</a>, SparkToro, January 2026</li>
+<li data-en="&lt;a href=&quot;https://searchengineland.com/repeated-chatgpt-runs-brand-visibility-468552&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;What repeated ChatGPT runs reveal about brand visibility&lt;/a&gt;, Search Engine Land" data-es="&lt;a href=&quot;https://searchengineland.com/repeated-chatgpt-runs-brand-visibility-468552&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;What repeated ChatGPT runs reveal about brand visibility&lt;/a&gt;, Search Engine Land"><a href="https://searchengineland.com/repeated-chatgpt-runs-brand-visibility-468552" target="_blank" rel="noopener">What repeated ChatGPT runs reveal about brand visibility</a>, Search Engine Land</li>
+<li data-en="&lt;a href=&quot;https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Introducing the new Bing Places for Business&lt;/a&gt;, Microsoft Bing Blog, October 2025" data-es="&lt;a href=&quot;https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Introducing the new Bing Places for Business&lt;/a&gt;, Microsoft Bing Blog, octubre de 2025"><a href="https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research" target="_blank" rel="noopener">Introducing the new Bing Places for Business</a>, Microsoft Bing Blog, October 2025</li>
+</ul>
+
+      </div>
+
+      <div class="faq-block">
+      <h2 data-en="Frequently asked questions" data-es="Preguntas frecuentes">Frequently asked questions</h2>
+      <h3 data-en="Why does ChatGPT give different answers to the same question?" data-es="¿Por qué ChatGPT da respuestas distintas a la misma pregunta?">Why does ChatGPT give different answers to the same question?</h3>
+      <p data-en="Each answer is built fresh, so the businesses it names can change from one try to the next. In BrightLocal&#x27;s study of local searches, repeat searches matched only 20–33% of the time across ChatGPT, Google AI Mode and AI Overviews." data-es="Cada respuesta se arma desde cero, así que los negocios que nombra pueden cambiar de un intento a otro. En el estudio de BrightLocal sobre búsquedas locales, las búsquedas repetidas coincidieron solo entre el 20 y el 33% de las veces en ChatGPT, Google AI Mode y AI Overviews.">Each answer is built fresh, so the businesses it names can change from one try to the next. In BrightLocal's study of local searches, repeat searches matched only 20–33% of the time across ChatGPT, Google AI Mode and AI Overviews.</p>
+      <h3 data-en="Can my business rank #1 on ChatGPT?" data-es="¿Mi negocio puede quedar #1 en ChatGPT?">Can my business rank #1 on ChatGPT?</h3>
+      <p data-en="Not in a fixed way. SparkToro found less than a 1-in-100 chance of getting the same list of brands twice. A better measure is how often AI names you across repeated tries, such as 4 out of 10." data-es="No de forma fija. SparkToro encontró una probabilidad menor a 1 en 100 de recibir la misma lista de marcas dos veces. Una mejor medida es cuántas veces te nombra la IA en intentos repetidos, por ejemplo 4 de 10.">Not in a fixed way. SparkToro found less than a 1-in-100 chance of getting the same list of brands twice. A better measure is how often AI names you across repeated tries, such as 4 out of 10.</p>
+      <h3 data-en="How do I measure my business&#x27;s AI visibility?" data-es="¿Cómo mido la visibilidad de mi negocio en la IA?">How do I measure my business's AI visibility?</h3>
+      <p data-en="Pick two questions a customer would ask. Ask each one 5 times in ChatGPT and 5 times in Google AI Mode, logged out, in a fresh private window each time. Count how many times out of 10 you appear in each tool, then repeat the same test in 30 days." data-es="Escoge dos preguntas que haría un cliente. Haz cada una 5 veces en ChatGPT y 5 veces en Google AI Mode, sin iniciar sesión y en una ventana privada nueva cada vez. Cuenta cuántas veces de 10 apareces en cada herramienta y repite la misma prueba en 30 días.">Pick two questions a customer would ask. Ask each one 5 times in ChatGPT and 5 times in Google AI Mode, logged out, in a fresh private window each time. Count how many times out of 10 you appear in each tool, then repeat the same test in 30 days.</p>
+      </div>
+
+      <div class="article-cta">
+        <h3 data-en="Want to know what AI says about your business today?" data-es="¿Quieres saber qué dice hoy la IA sobre tu negocio?">Want to know what AI says about your business today?</h3>
+        <a href="/audit" class="btn btn-primary btn-lg" data-en="Run the free AI Visibility Check" data-es="Haz el diagnóstico gratis de visibilidad en IA">Run the free AI Visibility Check</a>
+      </div>
+
+    </div>
+  </article>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-copy" id="footer-copy">© 2026 AUDAZ Agency LLC. All rights reserved.</span>
+      <span class="footer-copy footer-address">15460 SW 256th St, Homestead, FL 33032</span>
+      <div class="footer-links">
+        <a href="/about" class="footer-link" data-en="About" data-es="Nosotros">About</a>
+        <a href="/services" class="footer-link" data-en="Services" data-es="Servicios">Services</a>
+        <a href="/portfolio" class="footer-link" data-en="Portfolio" data-es="Portafolio">Portfolio</a>
+        <a href="/contact" class="footer-link" data-en="Contact" data-es="Contacto">Contact</a>
+      </div>
+      <span class="footer-tagline" id="footer-tagline">We don't do quiet.</span>
+    </div>
+  </footer>
+
+  <!-- WhatsApp -->
+  <a href="#" class="whatsapp-btn" id="whatsapp-btn" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
