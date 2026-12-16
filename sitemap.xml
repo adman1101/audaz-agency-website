@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://audaz.agency/blog</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -111,6 +111,12 @@
   <url>
     <loc>https://audaz.agency/blog/ai-names-businesses-with-recent-reviews</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://audaz.agency/blog/reddit-chatgpt-government-sites</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
